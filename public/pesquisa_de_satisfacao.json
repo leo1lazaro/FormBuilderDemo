@@ -1,0 +1,103 @@
+{
+  "id": "pesquisa_de_satisfacao",
+  "title": "Pesquisa de Satisfação",
+  "createdAt": "2026-03-15T03:15:54.050Z",
+  "styles": {
+    "backgroundColor": "#f3f4f6",
+    "cardColor": "#ffffff",
+    "textColor": "#111827",
+    "borderRadius": "16px"
+  },
+  "fields": [
+    {
+      "id": "1b429986-7982-4922-bc57-dbc8eae841c3",
+      "name": "Texto curto",
+      "idTipo": 1,
+      "idForm": 0,
+      "label": "NOME COMPLETO",
+      "tipo": 1,
+      "configs": {
+        "width": "100%",
+        "height": "40px",
+        "placeHolder": "Digite seu nome",
+        "required": false
+      }
+    },
+    {
+      "id": "1df87b2b-edd3-4d41-907e-ccce91018f18",
+      "name": "Escolha única",
+      "idTipo": 2,
+      "idForm": 0,
+      "label": "SEXO",
+      "tipo": 2,
+      "configs": {
+        "width": "100%",
+        "height": "auto",
+        "required": false,
+        "direction": "row"
+      },
+      "options": [
+        {
+          "id": "69be9e18-1f58-44f7-9c35-4c7b48b68281",
+          "label": "M",
+          "value": "m"
+        },
+        {
+          "id": "f8f458ed-3f42-4093-bc4f-5278eb94324f",
+          "label": "F",
+          "value": "f"
+        }
+      ]
+    },
+    {
+      "id": "d5be863a-ce1c-40a1-a08c-2b6c43fd8b3f",
+      "name": "Múltipla seleção",
+      "idTipo": 3,
+      "idForm": 0,
+      "label": "QUAIS PARTES DO SISTEMA VOCÊ MAIS GOSTA",
+      "tipo": 3,
+      "configs": {
+        "width": "100%",
+        "height": "auto",
+        "required": false,
+        "direction": "row"
+      },
+      "options": [
+        {
+          "id": "132e9209-ce05-476c-a2c4-bfe4d3672c1b",
+          "label": "Painéis",
+          "value": "paineis"
+        },
+        {
+          "id": "d945ff06-d3b2-4603-90ae-8e199737e012",
+          "label": "Caixas",
+          "value": "caixas"
+        },
+        {
+          "id": "57241103-4030-405d-ae9a-37a3aef71fcc",
+          "label": "Caixas automáticos",
+          "value": "caixas_automaticos"
+        },
+        {
+          "id": "e6025ee4-7580-4ac2-975f-cbc68881fc66",
+          "label": "My little dick on your ass",
+          "value": "my_little_dick_on_your_ass"
+        }
+      ]
+    },
+    {
+      "id": "3e91ee52-aa9a-421d-a241-8542335669cd",
+      "name": "Texto curto",
+      "idTipo": 1,
+      "idForm": 0,
+      "label": "Recomendaria nosso sistema para outro estabelicimento comercial?",
+      "tipo": 1,
+      "configs": {
+        "width": "100%",
+        "height": "40px",
+        "placeHolder": "Digite aqui...",
+        "required": false
+      }
+    }
+  ]
+}
